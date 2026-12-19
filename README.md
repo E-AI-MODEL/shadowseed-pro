@@ -1,5 +1,11 @@
 # Shadowseed Pro
 
+> **Frozen research archive.** This repository is preserved as the research
+> record and negative archive of the Shadowseed line; it is not under active
+> product development and claims no proven general improvement over strong
+> baselines or ordinary notes. The one living laboratory is **NGBSE20.3**.
+> See [Archive status](docs/ARCHIVE-STATUS.md).
+
 <p align="center">
   <strong>A model-independent, auditable memory and validation engine for language-model applications.</strong>
 </p>
