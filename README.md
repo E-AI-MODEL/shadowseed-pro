@@ -1,5 +1,7 @@
 # Shadowseed Pro
 
+> **Frozen research archive** — preserved as the research and negative record of the Shadowseed line, not under active product development, with no proven general improvement over strong baselines or ordinary notes claimed. The one living laboratory is **NGBSE20.3**; see [Archive status](docs/ARCHIVE-STATUS.md).
+
 <p align="center">
   <strong>A model-independent, auditable memory and validation engine for language-model applications.</strong>
 </p>
@@ -16,10 +18,7 @@
 
 Shadow Seed Learning (SSL) records **bounded epistemic candidates for investigation**, not hidden truth. A candidate may be a suspected gap, doubt, missing relation or boundary, dependency, unstated assumption, alternative hypothesis, contradiction to investigate, or relevant what-if direction. A new seed starts powerless. It may be remembered, recur, be contradicted, receive independently verified support, and only influence a later answer after the configured Validation Gate and a current point-of-use authorization both allow it.
 
-The product now has an explicit split. `ShadowseedEngine` is the reusable SSL
-pipeline and never calls a language model. The local Workbench is the first
-complete client of that pipeline: it provides chat, inspection, comparison,
-feedback, export, and standalone packaging.
+The product now has an explicit split. `ShadowseedEngine` is the reusable SSL pipeline and never calls a language model. The local Workbench is the first complete client of that pipeline: it provides chat, inspection, comparison, feedback, export, and standalone packaging.
 
 ## Research evidence update (29 October 2026)
 
